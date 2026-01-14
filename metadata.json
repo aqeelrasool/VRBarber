@@ -1,0 +1,7 @@
+{
+  "name": "VR Barber - Futuristic Grooming",
+  "description": "An ultra-modern, year-2050 barber shop experience with AI-powered hairstyle advising and cyberpunk aesthetics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
